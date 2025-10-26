@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glowing aura -->
+  <circle cx="100" cy="100" r="90" fill="url(#auraGradient)" opacity="0.7">
+    <animate attributeName="r" values="85;95;85" dur="2s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Face shape -->
+  <circle cx="100" cy="100" r="70" fill="url(#faceGradient)" />
+  
+  <!-- Eyes -->
+  <circle cx="75" cy="85" r="12" fill="#ffffff">
+    <animate attributeName="r" values="12;10;12" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="125" cy="85" r="12" fill="#ffffff">
+    <animate attributeName="r" values="12;10;12" dur="3s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Pupils -->
+  <circle cx="75" cy="85" r="6" fill="#1E3A8A">
+    <animate attributeName="cy" values="85;83;85" dur="3s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="125" cy="85" r="6" fill="#1E3A8A">
+    <animate attributeName="cy" values="85;83;85" dur="3s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Big smile -->
+  <path d="M70,110 Q100,140 130,110" stroke="#ffffff" stroke-width="4" fill="none">
+    <animate attributeName="d" values="M70,110 Q100,140 130,110;M70,112 Q100,145 130,112;M70,110 Q100,140 130,110" dur="3s" repeatCount="indefinite" />
+  </path>
+  
+  <!-- Magical sparkles - more and brighter -->
+  <circle cx="60" cy="60" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite" />
+    <animate attributeName="r" values="2;4;2" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="140" cy="60" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="r" values="2;4;2" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="100" cy="40" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1s" repeatCount="indefinite" />
+    <animate attributeName="r" values="2;4;2" dur="1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="50" cy="100" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite" />
+    <animate attributeName="r" values="2;4;2" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="150" cy="100" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" repeatCount="indefinite" />
+    <animate attributeName="r" values="2;4;2" dur="1.2s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Gradients -->
+  <defs>
+    <radialGradient id="auraGradient" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="faceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+</svg>

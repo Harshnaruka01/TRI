@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Glowing aura -->
+  <circle cx="100" cy="100" r="90" fill="url(#auraGradient)" opacity="0.8">
+    <animate attributeName="r" values="90;95;90" dur="3s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Face shape -->
+  <circle cx="100" cy="100" r="70" fill="url(#faceGradient)" />
+  
+  <!-- Eyes -->
+  <path d="M65,80 Q75,75 85,80" stroke="#ffffff" stroke-width="3" fill="none" />
+  <path d="M115,80 Q125,75 135,80" stroke="#ffffff" stroke-width="3" fill="none" />
+  
+  <!-- Proud smile -->
+  <path d="M70,110 Q100,130 130,110" stroke="#ffffff" stroke-width="4" fill="none">
+    <animate attributeName="d" values="M70,110 Q100,130 130,110;M70,112 Q100,132 130,112;M70,110 Q100,130 130,110" dur="4s" repeatCount="indefinite" />
+  </path>
+  
+  <!-- Crown/achievement symbol -->
+  <path d="M70,50 L100,30 L130,50 L120,60 L80,60 Z" fill="#F59E0B" opacity="0.9">
+    <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite" />
+  </path>
+  
+  <!-- Magical sparkles -->
+  <circle cx="60" cy="70" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="140" cy="70" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="100" cy="150" r="3" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="70" cy="130" r="2" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="130" cy="130" r="2" fill="#F59E0B">
+    <animate attributeName="opacity" values="0;1;0" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  
+  <!-- Gradients -->
+  <defs>
+    <radialGradient id="auraGradient" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="faceGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+  </defs>
+</svg>
